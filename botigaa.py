@@ -47,6 +47,6 @@ def calcular_preu(preu, tipus, edat):
     print("El total es:")
     print(preu_final)
 
-# Execució de prova
+# Execució de provas
 calcular_preu(100, "ROBA", 15)
 calcular_preu(200, "ELECTRONICA", 40)
